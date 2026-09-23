@@ -3,7 +3,7 @@
   <h1>🌟 Shikha-Bengali-Alpaca</h1>
   <p>A Curated Bengali Instruction-Following Dataset for Fine-Tuning LLMs</p>
   
-  [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-FFD21E)](https://huggingface.co/datasets/shuvo-halder00/Shikha-Bengali-Alpaca)
+  [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-FFD21E)](https://huggingface.co/datasets/shuvo-halder/Shikha-Bengali-Alpaca)
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
   [![Python](https://img.shields.io/badge/Python-3.8+-green.svg)](https://www.python.org/)
 </div>
@@ -35,7 +35,7 @@ pip install datasets
 from datasets import load_dataset
 
 # Load the dataset from Hugging Face
-dataset = load_dataset("shuvo-halder00/Shikha-Bengali-Alpaca")
+dataset = load_dataset("shuvo-halder/Shikha-Bengali-Alpaca")
 
 # Print the first training example
 print(dataset['train'][0])
