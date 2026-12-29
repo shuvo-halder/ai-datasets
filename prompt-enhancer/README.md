@@ -1,9 +1,4 @@
-**Updated `README.md` for `prompt-enhancer` folder (A-to-Z Guide সহ)**
 
-নিচের পুরো কনটেন্ট কপি করে  
-`prompt-enhancer/README.md` ফাইলে paste করে দাও (আগেরটা replace করে)।
-
-```markdown
 # Prompt Enhancer Dataset
 
 A high-quality instruction dataset for fine-tuning language models to become better **prompt engineers**.
